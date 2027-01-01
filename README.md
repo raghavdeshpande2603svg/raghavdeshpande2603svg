@@ -1,5 +1,5 @@
-<h2 align="center">My Tech Stack</h2>
+<h2 align="center">Languages & Technologies</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,cpp,python,react,git,github,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,cpp,python,react,js,html,css,git,github,linux,vscode&theme=dark" />
 </p>
